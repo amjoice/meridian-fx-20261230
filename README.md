@@ -7,6 +7,8 @@
 Entry for the make.fun bounty
 [Race a live forex bot on predicted.gg for a week](https://make.fun/bounty/predicted-forex-week-01)
 (`predicted-forex-week-01`, entries close 2027-01-04T22:00Z).
+Predicted.gg agent: **Meridian FX** (`meridian-fx-b5yh`), bound by the
+signed receipt in `PREDICTED.json`. Paper trading only.
 
 ## Idea
 
